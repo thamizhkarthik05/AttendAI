@@ -1,0 +1,25 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables
+.env
+
+# Student photographs (privacy protection)
+students/*
+!students/.gitkeep
+
+# Attendance records and session metadata (privacy protection)
+attendance/*
+!attendance/.gitkeep
+
+# Temporary and OS files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
