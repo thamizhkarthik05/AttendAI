@@ -75,6 +75,12 @@ students/
 
 ## 7. Running the Application
 
+### Version 2 Desktop GUI (Recommended)
+```powershell
+.\.venv\Scripts\python.exe app.py
+```
+
+### Version 1 Command-Line Mode
 Start a new 15-minute attendance session using the default local webcam (`0`):
 ```powershell
 .\.venv\Scripts\python.exe main.py --camera 0

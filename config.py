@@ -55,3 +55,11 @@ SESSION_DURATION_SECONDS: int = 15 * 60
 
 # UI Window settings
 WINDOW_TITLE: str = "AttendAI"
+APP_VERSION: str = "2.0.2"
+
+# Version 2 paths & defaults
+DATA_DIR: Path = BASE_DIR / "data"
+DB_PATH: Path = DATA_DIR / "attendai.db"
+BACKUPS_DIR: Path = BASE_DIR / "backups"
+LOCAL_SETTINGS_PATH: Path = BASE_DIR / "local_settings.json"
+DEFAULT_MIN_ATTENDANCE_PCT: float = 75.0

@@ -52,4 +52,15 @@ Run automated tests with:
 ```powershell
 .\.venv\Scripts\python.exe -m pytest -v
 ```
-Physical webcam recognition must be validated separately with consenting participants.
+Physical webcam/smartphone recognition and GUI interactions must be validated separately with consenting participants.
+
+## Skill Utilization Policy (Version 2)
+
+- **writing-plans:** Prepare sequential, testable implementation plans before major changes.
+- **systematic-debugging:** Investigate root causes before fixing defects.
+- **test-driven-development:** Write tests for new business logic before or alongside implementation.
+- **verification-before-completion:** Execute actual verification commands (`pytest`, import checks) before claiming completion.
+- **python-design-patterns / python-resource-management:** Keep GUI separated from services, database, and CV engine; ensure safe camera, thread, and SQLite resource cleanup.
+- **database-migration:** Use parameterized SQLite queries, atomic transactions, and repeatable legacy CSV/JSON imports.
+- **ui-ux-pro-max (adapted to CustomTkinter):** Maintain consistent spacing, accessible contrast, light/dark theme support, and responsive layouts.
+- **Restrictions:** Never introduce React, Flask, FastAPI, Django, PostgreSQL, or Docker in Version 2; never commit student photos, biometric data, or private camera URLs; never push to GitHub without explicit approval.

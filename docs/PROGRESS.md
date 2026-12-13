@@ -1,9 +1,12 @@
-# AttendAI Version 1 — Progress Log
+# AttendAI — Progress Log
 
 ## Current Status
 
-**Version 1 implementation and automated unit testing are complete.**
-Live webcam recognition with consenting participants remains to be manually verified.
+**Version 2.0.2 Camera Configuration UI/UX Redesign is complete (30/30 tests passing).**
+- Redesigned `gui/settings.py` with a two-column layout, permanent visible labels, user-friendly camera source names, dynamic Device Index vs. Stream URL fields, processing resolution options, connection status badge, live diagnostics, General Settings, Appearance, and Data & Backup.
+- Fixed CustomTkinter 6.0.0 `CTkFrame._draw()` `AttributeError` when `_canvas` is `None` and replaced `CTkScrollableFrame` in `SimpleTable` with `ttk.Treeview`.
+- Fixed camera source persistence so `ip_stream` with an empty URL raises `ValueError` instead of silently falling back to index `0`, and auto-selects `ip_stream` when an HTTP/RTSP URL is saved in Settings.
+Interactive GUI and live camera recognition with consenting participants remain to be manually verified.
 
 ## Completed Tasks
 

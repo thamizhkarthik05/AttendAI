@@ -2,13 +2,15 @@
 .venv/
 venv/
 
-# Python cache
+# Python & pytest cache
 __pycache__/
 *.py[cod]
 *$py.class
+.pytest_cache/
 
-# Environment variables
+# Environment variables & local settings
 .env
+local_settings.json
 
 # Student photographs (privacy protection)
 students/*
@@ -17,6 +19,13 @@ students/*
 # Attendance records and session metadata (privacy protection)
 attendance/*
 !attendance/.gitkeep
+
+# SQLite databases and backups (privacy protection)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.db-journal
+backups/
 
 # Temporary and OS files
 .DS_Store
